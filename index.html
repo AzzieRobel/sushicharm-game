@@ -1,8 +1,10 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Global site tag (gtag.js) - Google Analytics -->
     <script
       async
       src="https://www.googletagmanager.com/gtag/js?id=G-CLN0X1XD8N"
@@ -13,31 +15,40 @@
         dataLayer.push(arguments);
       }
       gtag('js', new Date());
-
       gtag('config', 'G-CLN0X1XD8N');
     </script>
+
     <meta name="author" content="Azzie Robel" />
-    <meta name="description" content="An online 3D slot machine game." />
+    <meta name="description" content="Sushi Charm - Play an online 3D slot machine game inspired by sushi!" />
     <meta
       name="keywords"
-      content="slot, slot machine game"
+      content="slot,slot machine game,sushi game,3D slot,sushi,casino,web game"
     />
     <title>Sushi Charm</title>
-    <link rel="icon" type="image/svg+xml" href="icons/favicon.ico" />
-    <link
-      rel="sake-icon"
-      sizes="180x180"
-      href="icons/sake-icon.png"
-    />
-    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" type="image/x-icon" href="icons/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="icons/sake-icon.png" />
+    <meta name="theme-color" content="#141417" />
     <style>
       html,
       body {
-        background-color: #141417;
+        height: 100%;
+        margin: 0;
+        padding: 0;
+        background: #141417;
+        color: #fff;
+        font-family: 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+      #root {
+        min-height: 100vh;
+        min-height: 100dvh;
+        display: flex;
+        flex-direction: column;
       }
     </style>
   </head>
-  <body style="background-color: #141417">
+  <body>
     <div id="root"></div>
     <script type="module" src="src/main.tsx"></script>
   </body>

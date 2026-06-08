@@ -31,7 +31,7 @@ const Button = (props: React.JSX.IntrinsicElements['group']) => {
       }}
     >
       <group
-        position={[713.17, 1157.193, -723.814]}
+        position={[713.17, 1157.193, -725.814]}
         rotation={[-Math.PI / 2, 0, 0]}
         scale={[130.456, 19.364, 45.456]}
       >

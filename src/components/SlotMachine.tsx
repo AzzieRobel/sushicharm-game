@@ -185,7 +185,7 @@ const SlotMachine = forwardRef(({ value }: SlotMachineProps, ref) => {
         position={[-7, 0, 0]}
         rotation={[0, 0, 0]}
         scale={[10, 10, 10]}
-        reelSegment={0}
+        reelSegment={1}
       />
       <Reel
         ref={reelRefs[1]}
@@ -194,7 +194,7 @@ const SlotMachine = forwardRef(({ value }: SlotMachineProps, ref) => {
         position={[0, 0, 0]}
         rotation={[0, 0, 0]}
         scale={[10, 10, 10]}
-        reelSegment={0}
+        reelSegment={1}
       />
       <Reel
         ref={reelRefs[2]}
@@ -203,7 +203,7 @@ const SlotMachine = forwardRef(({ value }: SlotMachineProps, ref) => {
         position={[7, 0, 0]}
         rotation={[0, 0, 0]}
         scale={[10, 10, 10]}
-        reelSegment={0}
+        reelSegment={1}
       />
       <Button
         scale={[0.055, 0.045, 0.045]}

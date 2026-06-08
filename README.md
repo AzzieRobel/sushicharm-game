@@ -46,13 +46,23 @@ Sushi Charm features an engaging slot machine experience with three reels and fo
 Follow these steps to run the project locally:
 
 1. **Install dependencies**  
+   Using Yarn:
    ```bash
    yarn
    ```
+   Or using npm:
+   ```bash
+   npm install
+   ```
 
 2. **Start the development server**  
+   Using Yarn:
    ```bash
    yarn dev
+   ```
+   Or using npm:
+   ```bash
+   npm run dev
    ```
 
 ---
